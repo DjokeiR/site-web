@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maison Lumière — Restaurant Gastronomique</title>
+  <meta name="description" content="Maison Lumière, restaurant gastronomique à Paris. Une cuisine d'auteur, des produits d'exception et une expérience inoubliable." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#accueil" class="nav__logo">Maison <span>Lumière</span></a>
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#accueil" class="nav__link">Accueil</a></li>
+        <li><a href="#menu" class="nav__link">Menu</a></li>
+        <li><a href="#chef" class="nav__link">Le Chef</a></li>
+        <li><a href="#galerie" class="nav__link">Galerie</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+        <li><a href="#reservation" class="btn btn--nav">Réserver</a></li>
+      </ul>
+      <button class="nav__toggle" id="nav-toggle" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="accueil">
+      <div class="hero__overlay"></div>
+      <div class="hero__content container">
+        <p class="hero__kicker reveal">Cuisine d'auteur — Paris 8ᵉ</p>
+        <h1 class="hero__title reveal">Maison Lumière</h1>
+        <p class="hero__subtitle reveal">L'art de sublimer le produit, une étoile de passion depuis 2012.</p>
+        <div class="hero__actions reveal">
+          <a href="#reservation" class="btn btn--primary">Réserver une table</a>
+          <a href="#menu" class="btn btn--ghost">Découvrir le menu</a>
+        </div>
+      </div>
+      <a href="#philosophie" class="hero__scroll" aria-label="Défiler vers le bas">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ============ PHILOSOPHIE ============ -->
+    <section class="section philosophie" id="philosophie">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__kicker">Notre philosophie</p>
+          <h2 class="section__title">Une cuisine de saison, au plus près du vivant</h2>
+        </div>
+        <div class="philosophie__grid">
+          <article class="card reveal">
+            <div class="card__icon">✦</div>
+            <h3>Produits d'exception</h3>
+            <p>Un partenariat direct avec trente producteurs, maraîchers et pêcheurs de petites exploitations françaises.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon">✦</div>
+            <h3>Carte vivante</h3>
+            <p>Le menu change au rythme des saisons et des arrivages, chaque semaine, sans jamais sacrifier la précision.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon">✦</div>
+            <h3>Accords mets &amp; vins</h3>
+            <p>Une cave de 400 références, des vins vivants et des accords imaginés par notre sommelière, Claire Vasseur.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MENU ============ -->
+    <section class="section menu" id="menu">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__kicker">La carte</p>
+          <h2 class="section__title">Menus du moment</h2>
+        </div>
+        <div class="menu__tabs reveal">
+          <button class="menu__tab is-active" data-tab="dejeuner">Déjeuner</button>
+          <button class="menu__tab" data-tab="diner">Dîner</button>
+          <button class="menu__tab" data-tab="degustation">Dégustation</button>
+        </div>
+
+        <div class="menu__panel is-active" id="dejeuner">
+          <div class="menu__item reveal">
+            <div class="menu__line"><h3>Velouté de potimarron</h3><span class="menu__dots"></span><span class="menu__price">28 €</span></div>
+            <p>Noisettes torréfiées, crème de Comté 24 mois, huile de sapin</p>
+          </div>
+          <div class="menu__item reveal">
+            <div class="menu__line"><h3>Saint-Jacques de Normandie</h3><span class="menu__dots"></span><span class="menu__price">42 €</span></div>
+            <p>Snackées à la plancha, céleri rôti, jus corsé à l'imbérique</p>
+          </div>
+          <div class="menu__item reveal">
+            <div class="menu__line"><h3>Pigeon de Racan</h3><span class="menu__dots"></span><span class="menu__price">46 €</span></div>
+            <p>Betterave fumée, genièvre, jus réduit au vin de paille</p>
+          </div>
+          <div class="menu__item reveal">
+            <div class="menu__line"><h3>Tarte fine au citron de Menton</h3><span class="menu__dots"></span><span class="menu__price">18 €</span></div>
+            <p>Meringue brûlée, sorbet bergamote, tuile de sarrasin</p>
+          </div>
+        </div>
+
+        <div class="menu__panel" id="diner">
+          <div class="menu__item">
+            <div class="menu__line"><h3>Huîtres spéciales n°3</h3><span class="menu__dots"></span><span class="menu__price">24 €</span></div>
+            <p>Mignonette au poivre de Timut, concombre, crème d'estragon</p>
+          </div>
+          <div class="menu__item">
+            <div class="menu__line"><h3>Turbot sauvage</h3><span class="menu__dots"></span><span class="menu__price">58 €</span></div>
+            <p>Rôti sur l'arête, chou-fleur confit, beurre blanc à la bière de garde</p>
+          </div>
+          <div class="menu__item">
+            <div class="menu__line"><h3>Agneau de Lozère</h3><span class="menu__dots"></span><span class="menu__price">54 €</span></div>
+            <p>Selle en croûte d'herbes, aubergine, condiment anchois-tomate</p>
+          </div>
+          <div class="menu__item">
+            <div class="menu__line"><h3>Sphère chocolat &amp; passion</h3><span class="menu__dots"></span><span class="menu__price">20 €</span></div>
+            <p>Chocolat grand cru 70 %, cœur coulant fruit de la passion</p>
+          </div>
+        </div>
+
+        <div class="menu__panel" id="degustation">
+          <div class="menu__featured reveal">
+            <h3>Menu « Sept Instants »</h3>
+            <p class="menu__featured-price">195 € — accord mets &amp; vins +105 €</p>
+            <p>Sept services en six mains, imaginés par le chef Julien Amblard et sa brigade.<br/>Le menu dégustation est proposé à l'ensemble de la table, du mardi au samedi soir.</p>
+          </div>
+          <div class="menu__item">
+            <div class="menu__line"><h3>Amuse-bouche en trio</h3><span class="menu__dots"></span><span class="menu__price">—</span></div>
+            <p>Le meilleur du marché du jour, servi en trois bouchées</p>
+          </div>
+          <div class="menu__item">
+            <div class="menu__line"><h3>Harmonie de la mer</h3><span class="menu__dots"></span><span class="menu__price">—</span></div>
+            <p>Huître, langoustine et maquereau, iodé et acidulé</p>
+          </div>
+          <div class="menu__item">
+            <div class="menu__line"><h3>Le légume en vedette</h3><span class="menu__dots"></span><span class="menu__price">—</span></div>
+            <p>Un légume de saison, traité en plat de résistance</p>
+          </div>
+          <div class="menu__item">
+            <div class="menu__line"><h3>Voliaille ou viande maturée</h3><span class="menu__dots"></span><span class="menu__price">—</span></div>
+            <p>Selon la sélection de la semaine, sauce mère de la maison</p>
+          </div>
+          <div class="menu__item">
+            <div class="menu__line"><h3>Dessert en mouvement</h3><span class="menu__dots"></span><span class="menu__price">—</span></div>
+            <p>Entremets, sorbet et mignardises, servis en fin de parcours</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CHEF ============ -->
+    <section class="section chef" id="chef">
+      <div class="container chef__grid">
+        <div class="chef__text reveal">
+          <p class="section__kicker">Le chef</p>
+          <h2 class="section__title">Julien Amblard</h2>
+          <p>Formé auprès des plus grandes maisons, Julien Amblard compose une cuisine d'émotion où chaque assiette raconte un terroir. Sa signature : la justesse du geste et le respect absolu du produit.</p>
+          <p>Avec sa brigade de douze cuisiniers, il travaille le vivant, la fermentation et le feu, dans une démarche zéro gaspillage.</p>
+          <blockquote class="chef__quote">« Une grande cuisine, c'est trois saveurs justes plutôt que dix saveurs bruyantes. »</blockquote>
+        </div>
+        <div class="chef__portrait reveal">
+          <div class="chef__photo">
+            <span>Portrait du chef</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALERIE ============ -->
+    <section class="section galerie" id="galerie">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__kicker">Galerie</p>
+          <h2 class="section__title">L'univers de la Maison</h2>
+        </div>
+        <div class="galerie__grid">
+          <figure class="galerie__item reveal galerie__item--tall"><div class="galerie__placeholder"><span>Salle principale</span></div></figure>
+          <figure class="galerie__item reveal"><div class="galerie__placeholder"><span>Plat signature</span></div></figure>
+          <figure class="galerie__item reveal"><div class="galerie__placeholder"><span>La cave</span></div></figure>
+          <figure class="galerie__item reveal"><div class="galerie__placeholder"><span>La brigade</span></div></figure>
+          <figure class="galerie__item reveal galerie__item--tall"><div class="galerie__placeholder"><span>Dessert</span></div></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RESERVATION ============ -->
+    <section class="section reservation" id="reservation">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__kicker">Réservation</p>
+          <h2 class="section__title">Réservez votre table</h2>
+        </div>
+        <form class="form reveal" id="reservation-form" novalidate>
+          <div class="form__row">
+            <div class="form__field">
+              <label for="nom">Nom complet</label>
+              <input type="text" id="nom" name="nom" placeholder="Votre nom" required />
+            </div>
+            <div class="form__field">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email" placeholder="vous@exemple.fr" required />
+            </div>
+          </div>
+          <div class="form__row form__row--three">
+            <div class="form__field">
+              <label for="date">Date</label>
+              <input type="date" id="date" name="date" required />
+            </div>
+            <div class="form__field">
+              <label for="heure">Heure</label>
+              <select id="heure" name="heure" required>
+                <option value="">Choisir…</option>
+                <option>12:00</option><option>12:30</option><option>13:00</option><option>13:30</option>
+                <option>19:00</option><option>19:30</option><option>20:00</option><option>20:30</option><option>21:00</option>
+              </select>
+            </div>
+            <div class="form__field">
+              <label for="convives">Convives</label>
+              <select id="convives" name="convives" required>
+                <option value="">Choisir…</option>
+                <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option>
+              </select>
+            </div>
+          </div>
+          <div class="form__field">
+            <label for="message">Demande particulière (facultatif)</label>
+            <textarea id="message" name="message" rows="3" placeholder="Allergies, occasion spéciale, menu végétarien…"></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary form__submit">Envoyer la demande</button>
+          <p class="form__success" id="form-success" hidden>Merci ! Votre demande a bien été enregistrée — nous vous confirmons par e-mail sous 24 h.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT / INFOS ============ -->
+    <section class="section contact" id="contact">
+      <div class="container contact__grid">
+        <div class="contact__info reveal">
+          <p class="section__kicker">Nous trouver</p>
+          <h2 class="section__title">Maison Lumière</h2>
+          <ul class="contact__list">
+            <li><strong>Adresse</strong>12 rue de la Renaissance, 75008 Paris</li>
+            <li><strong>Téléphone</strong>+33 1 42 00 00 00</li>
+            <li><strong>E-mail</strong>reservations@maisonlumiere.fr</li>
+            <li><strong>Horaires</strong>Mardi – Samedi · 12h–13h45 &amp; 19h–21h30<br/>Fermé dimanche &amp; lundi</li>
+          </ul>
+          <div class="contact__map">
+            <div class="contact__map-placeholder"><span>Plan d'accès</span></div>
+          </div>
+        </div>
+        <aside class="contact__aside reveal">
+          <h3>Infos pratiques</h3>
+          <p><strong>Menu « Sept Instants »</strong> : 195 €, proposé à toute la table le soir.</p>
+          <p><strong>Vestiaire</strong> et parking partenaire à 50 m (parking Berri).</p>
+          <p><strong>Groupes</strong> : privatisation possible jusqu'à 14 couverts, sur devis.</p>
+          <p><strong>Animaux</strong> : nos amis les chiens sont les bienvenus au salon.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__logo">Maison <span>Lumière</span></p>
+      <nav class="footer__nav">
+        <a href="#menu">Menu</a><a href="#chef">Le Chef</a><a href="#reservation">Réserver</a><a href="#contact">Contact</a>
+      </nav>
+      <p class="footer__legal">© <span id="year"></span> Maison Lumière — Tous droits réservés</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
